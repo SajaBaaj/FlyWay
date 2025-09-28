@@ -1,0 +1,494 @@
+:root {
+    /* --default-color: rgb(0, 245, 245); */
+    --default-color: #48D1CC;
+    --dark-color: #36a5a2;
+    --trans-color: #48d1cda4;
+    --baby-color: #ebfcfb;
+}
+
+body {
+    background-color: var(--baby-color);
+    overflow-x: hidden;
+}
+
+/* Book Start */
+#book-body {
+    background: linear-gradient(rgba(0, 0, 0, 0.347), rgba(0, 0, 0, 0.237)), url(../img/shifaaz-shamoon-_STLYdogRF4-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.book-form {
+    margin: 130px auto;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: var(--trans-color);
+}
+
+.form-title {
+    color: white;
+    font-family: "Winky Sans", sans-serif;
+    text-align: center;
+}
+
+.form-input:focus {
+    color: white;
+    outline: none;
+
+}
+
+.book-form input::placeholder {
+    color: white;
+    font-family: "Exo 2";
+}
+
+
+.form-input {
+    width: 90%;
+    background-color: transparent;
+    border: 0;
+    border-bottom: 1px solid white;
+    margin: 20px auto;
+}
+
+input[type="date"] {
+    color: white;
+}
+
+.book-form .date-input {
+    color: white;
+}
+
+.form-button {
+    margin: auto 100px;
+    padding: 10px 30px;
+    border-radius: 25px;
+    border: 0;
+    background-color: var(--default-color);
+    border: 1px solid #428e8c;
+    color: white;
+    font-family: "Exo 2";
+}
+
+.form-button:hover {
+    background-color: var(--trans-color);
+}
+
+/* Book End */
+.carousel-item {
+    height: 100vh;
+}
+
+#img-1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.578), rgba(0, 0, 0, 0.29)), url(../img/calin-stan-x-HCoTDGgZw-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#img-2 {
+    background: linear-gradient(rgba(0, 0, 0, 0.578), rgba(0, 0, 0, 0.29)), url(../img/pen_ash-SbiO0V2KTFU-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#img-3 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.578), rgba(0, 0, 0, 0.29)), url(../img/shifaaz-shamoon-_STLYdogRF4-unsplash\ -\ Copy.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.header-slider {}
+
+.c-item {
+    min-height: 300px;
+    position: relative;
+}
+
+
+.head-title {
+    color: white;
+    font-family: "Winky Sans", sans-serif;
+    font-size: 50px;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+.btn-book {
+    position: absolute;
+    /* margin-top: 70px; */
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 55px;
+    color: white;
+    background-color: var(--default-color);
+    border: 2px solid var(--default-color);
+    border-radius: 35px;
+    font-size: 20px;
+    font-family: "Exo 2", sans-serif;
+}
+
+.btn-book:hover {
+    color: white;
+    background-color: var(--trans-color);
+    border: 2px solid var(--default-color);
+}
+
+/* Nav Start */
+
+.top-nav,
+.top-nav .active {
+    color: white !important;
+    font-size: 22px;
+    font-family: "Exo 2";
+    margin-right: 24px;
+    transition: all 0.3s ease-in-out;
+}
+
+.top-nav:hover {
+    letter-spacing: 2px;
+    color: var(--default-color) !important;
+}
+
+.brand {
+    font-family: "Winky Sans", sans-serif;
+    color: var(--default-color);
+}
+
+.navbar-brand {
+    font-family: "Winky Sans", sans-serif;
+    font-size: 40px;
+    color: var(--default-color);
+}
+
+.navbar-brand:hover {
+    color: var(--default-color);
+}
+
+/* Nav End */
+/* Tour Start */
+.tours {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.trip-container {
+    margin: 30px auto;
+    /* padding: 30px; */
+    width: 400px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: rgb(217, 230, 230);
+}
+
+.trip-card {
+    border-radius: 50% !important;
+}
+
+.trip-item {
+    margin: 20px;
+}
+
+.trip-nav {
+    color: var(--default-color);
+}
+
+.trip-nav:hover {
+    color: var(--default-color);
+}
+
+.trip-nav.active {
+    background-color: var(--default-color) !important;
+    color: white !important;
+    border-radius: 25px;
+}
+
+.tour-card {
+    position: relative;
+    color: white;
+    margin-bottom: 30px;
+    border: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.tour-card:hover {
+    border-radius: 20%;
+
+    .tour-card-body {
+        display: block;
+    }
+}
+
+.tour-title {
+    font-family: "Winky Sans", sans-serif;
+    font-weight: bold;
+    color: var(--default-color);
+    margin-bottom: 15px;
+}
+
+.trip-img {
+    max-height: 500px;
+}
+
+.tour-card-body {
+    display: none;
+    position: absolute;
+    /* border-radius: 50%; */
+    /* width: 90%; */
+    /* height: 20%; */
+    /* border-bottom-left-radius: 55%; */
+    /* border-bottom-right-radius: 55%; */
+    background-color: #48d1cd86;
+    color: rgb(27, 63, 67);
+    margin-top: 440px;
+
+}
+
+.tour-card-1 {
+    background-image: url(../img/Maldiv.jpg);
+}
+
+.tour-card-2 {
+    background-image: url(../img/Costa\ Ricaa.jpg);
+}
+
+.tour-card-3 {
+    background-image: url(../img/Iceland.jpg);
+}
+
+.tour-card-4 {
+    background-image: url(../img/switzerland.jpg);
+}
+
+.tour-card-1,
+.tour-card-2,
+.tour-card-3,
+.tour-card-4 {
+    background-position: center;
+    background-size: cover;
+    height: 550px;
+}
+
+.tour-desc {
+    font-family: "Exo 2", sans-serif;
+    margin-bottom: 90px;
+}
+
+
+/* Tour End */
+/* About Start */
+.about {
+    padding: 80px 0;
+}
+
+.about-title {
+    font-family: "Winky Sans", sans-serif;
+    color: var(--default-color);
+}
+
+.about-desc {
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+.about-img {
+    border-radius: 9px;
+}
+
+/* About End */
+/* Travel Start */
+.travel {
+    padding: 80px 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url(../img/hushaan-fromtinyisles-KfCCOfmhPYc-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 700px;
+}
+
+.travel-title {
+    margin-top: 50px;
+    font-family: "Winky Sans", sans-serif;
+    color: var(--default-color);
+    font-size: 50px;
+}
+
+.travel-desc {
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+.travel-text {
+    padding: 150px 20px 40px 20px;
+    font-size: 20px;
+}
+
+.travel-btn {
+    padding: 13px 20px;
+    font-size: 20px;
+    background-color: var(--default-color);
+    color: white;
+    border-radius: 55px;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.travel-btn:hover {
+    background-color: var(--trans-color);
+}
+
+/* Travel End */
+/* Rating Start */
+.rating {
+    padding: 100px 0;
+}
+
+.rating-title {
+    font-family: "Winky Sans", sans-serif;
+    color: var(--default-color);
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.rating-desc {
+    margin-bottom: 30px;
+}
+
+.rate-img {
+    height: 300px;
+}
+
+.rate-stars {
+    color: gold;
+
+}
+
+/* Rating End */
+/* Trip Start */
+.trip {
+    padding: 80px 0;
+}
+
+.trip-title {
+    font-family: "Winky Sans", sans-serif;
+    color: var(--default-color);
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.trip-desc {
+    margin-bottom: 30px;
+}
+
+.trip-price {
+    color: var(--default-color);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Trip End */
+/* Footer Start */
+footer {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url(../img/mike-swigunski-ueBmz9K8zTg-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 550px;
+}
+
+.foot-row {
+    margin-top: 100px;
+    padding: 100px 0;
+
+}
+
+.foot-col {
+    margin: auto;
+}
+
+.foot-brand {
+    font-size: 70px;
+}
+
+.foot-title {
+    margin-bottom: 35px;
+    color: var(--default-color);
+    font-size: 30px;
+    font-family: "Exo 2";
+    font-weight: bold;
+}
+
+.foot-link {
+    margin-bottom: 10px;
+}
+
+.foot-link,
+.foot-link a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition: all 0.3s ease-in-out;
+
+}
+
+.foot-link:hover a {
+    padding-left: 15px;
+    color: var(--default-color);
+}
+
+.foot-icon {
+    margin-right: 17px;
+    font-size: 25px;
+    color: white;
+}
+
+.foot-icon:hover {
+    color: var(--default-color);
+}
+
+.copyright {
+    padding-top: 15px;
+    border-top: 1px var(--baby-color) solid;
+}
+
+.sj {
+    color: var(--default-color);
+    font-weight: bold;
+}
+
+/* Footer End */
+/* Arrow */
+#scrolltop {
+    /* visibility: hidden; */
+    /* display: none; */
+    position: fixed;
+    z-index: 99999;
+    right: 15px;
+    bottom: 15px;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    background-color: var(--default-color);
+    color: white;
+    font-size: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.scroll-arrow {}
+
+.scroll-arrow:hover {
+    background-color: var(--baby-color);
+    cursor: pointer;
+}
+
+::-webkit-scrollbar {
+    background-color: white;
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--default-color);
+    border-radius: 25px;
+}
